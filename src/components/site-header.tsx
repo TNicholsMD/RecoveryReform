@@ -5,6 +5,7 @@ import { Logo } from "./logo";
 const navItems = [
   { label: "Home", to: "/" },
   { label: "Who We Are", to: "/who-we-are" },
+  { label: "Contact", to: "/contact" },
   { label: "Donate", to: "/donate" },
 ] as const;
 
