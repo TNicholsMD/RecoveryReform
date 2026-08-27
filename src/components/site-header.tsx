@@ -5,6 +5,7 @@ import { Logo } from "./logo";
 const navItems = [
   { label: "Home", to: "/" },
   { label: "Who We Are", to: "/who-we-are" },
+  { label: "Donate", to: "/donate" },
 ] as const;
 
 export function SiteHeader() {
@@ -26,11 +27,17 @@ export function SiteHeader() {
               {item.label}
             </Link>
           ))}
-          <Link
-            to="/who-we-are"
-            className="inline-flex items-center justify-center rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-all hover:bg-navy-deep hover:shadow-lg hover:shadow-navy/20"
+          <a
+            href="mailto:hello@recoveryreform.org"
+            className="inline-flex items-center justify-center rounded-full border border-navy/20 px-5 py-2.5 text-sm font-semibold text-navy transition-all hover:bg-sand"
           >
             Get Support
+          </a>
+          <Link
+            to="/donate"
+            className="inline-flex items-center justify-center rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-all hover:bg-navy-deep hover:shadow-lg hover:shadow-navy/20"
+          >
+            Donate
           </Link>
         </nav>
 
@@ -77,12 +84,19 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
-            <Link
-              to="/who-we-are"
-              className="mt-2 inline-flex items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-primary-foreground"
+            <a
+              href="mailto:hello@recoveryreform.org"
+              className="inline-flex items-center justify-center rounded-full border border-navy/20 px-5 py-3 text-sm font-semibold text-navy"
               onClick={() => setOpen(false)}
             >
               Get Support
+            </a>
+            <Link
+              to="/donate"
+              className="inline-flex items-center justify-center rounded-full bg-navy px-5 py-3 text-sm font-semibold text-primary-foreground"
+              onClick={() => setOpen(false)}
+            >
+              Donate
             </Link>
           </nav>
         </div>
