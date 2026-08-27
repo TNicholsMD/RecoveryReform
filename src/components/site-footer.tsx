@@ -31,6 +31,11 @@ export function SiteFooter() {
                   Who We Are
                 </Link>
               </li>
+              <li>
+                <Link to="/donate" className="text-white/70 transition-colors hover:text-white">
+                  Donate
+                </Link>
+              </li>
             </ul>
           </div>
 
