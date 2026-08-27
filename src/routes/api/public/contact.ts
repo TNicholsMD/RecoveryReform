@@ -99,10 +99,8 @@ export const Route = createFileRoute("/api/public/contact")({
 });
 
 function escapeHtml(value: string): string {
-  return value
-    .replace(/&/g, "&")
-    .replace(/</g, "<")
-    .replace(/>/g, ">")
-    .replace(/"/g, """)
-    .replace(/'/g, "&#39;");
+  return value.replace(/[&<>"']/g, (ch) => {
+    const code = ch.charCodeAt(0);
+    return `&#${code};`;
+  });
 }
