@@ -1,5 +1,6 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { createFileRoute, Link } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/donate")({
   head: () => ({
@@ -8,7 +9,7 @@ export const Route = createFileRoute("/donate")({
       {
         name: "description",
         content:
-          "Your gift to Recovery Reform, a registered non-profit peer support community, funds harm reduction, peer support, and evidence-based addiction care for the people the old model leaves behind.",
+          "Support Recovery Reform, a registered non-profit peer support community. Secure online giving is coming soon — be notified when it launches, or reach out about other ways to give.",
       },
       { property: "og:title", content: "Donate — Recovery Reform" },
       {
@@ -47,7 +48,6 @@ function DonatePage() {
   const [amount, setAmount] = useState<number>(50);
   const [custom, setCustom] = useState<string>("");
   const [recurring, setRecurring] = useState<boolean>(false);
-  const [name, setName] = useState<string>("");
   const [email, setEmail] = useState<string>("");
   const [submitted, setSubmitted] = useState<boolean>(false);
 
@@ -63,26 +63,44 @@ function DonatePage() {
       {/* Hero */}
       <section className="hero-gradient relative overflow-hidden text-white">
         <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-28">
-          <p className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-xs font-medium uppercase tracking-widest text-white/80">
-            Donate
-          </p>
+          <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-xs font-medium uppercase tracking-widest text-white/80">
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal opacity-75" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-teal" />
+            </span>
+            Coming soon
+          </span>
           <h1 className="mt-6 max-w-3xl font-display text-4xl font-bold leading-[1.05] tracking-tight sm:text-6xl">
-            Recovery looks different here — because of you.
+            Secure online giving is on the way.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/80">
-            Recovery Reform is a registered non-profit. Every gift directly
-            supports peer mentorship, harm reduction, and evidence-based
-            addiction care for people the old model leaves behind.
+            Recovery Reform is a registered non-profit. We're putting the
+            finishing touches on secure, tax-deductible online giving. Share
+            your email and we'll let you the moment it goes live — or reach out
+            about giving today by mail or other arrangement.
           </p>
+          <div className="mt-9 flex flex-wrap gap-4">
+            <a
+              href="#notify"
+              className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-navy transition-colors hover:bg-white/90"
+            >
+              Notify me when giving launches
+            </a>
+            <a
+              href="mailto:hello@recoveryreform.org"
+              className="inline-flex items-center justify-center rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+            >
+              Give another way
+            </a>
+          </div>
         </div>
       </section>
 
-      {/* Donation form */}
+      {/* Notify form + impact */}
       <section className="bg-background">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
           <div className="grid gap-12 lg:grid-cols-[1.2fr_1fr]">
-            {/* Form card */}
-            <div>
+            <div id="notify">
               {submitted ? (
                 <div className="rounded-2xl border border-navy/10 bg-card p-8 shadow-sm sm:p-10">
                   <div className="flex h-14 w-14 items-center justify-center rounded-full bg-teal-soft text-navy">
@@ -100,13 +118,13 @@ function DonatePage() {
                     </svg>
                   </div>
                   <h2 className="mt-6 font-display text-3xl font-bold text-navy">
-                    Thank you{name ? `, ${name.split(" ")[0]}` : ""}.
+                    You're on the list.
                   </h2>
                   <p className="mt-4 text-lg leading-relaxed text-foreground/80">
-                    Your {recurring ? "monthly " : ""}gift of{" "}
-                    <strong>${gift.toLocaleString()}</strong> means someone won't
-                    have to do this alone. We'll reach out to{" "}
-                    {email || "you"} shortly with next steps.
+                    We'll email{" "}
+                    <strong className="text-navy">{email || "you"}</strong> the
+                    moment secure online giving goes live. Thank you for
+                    standing with this community.
                   </p>
                   <Link
                     to="/"
@@ -121,13 +139,13 @@ function DonatePage() {
                   className="rounded-2xl border border-navy/10 bg-card p-8 shadow-sm sm:p-10"
                 >
                   <h2 className="font-display text-2xl font-bold text-navy">
-                    Make a gift
+                    Be notified when giving launches
                   </h2>
                   <p className="mt-2 text-sm leading-relaxed text-foreground/70">
-                    Choose an amount — your gift is tax-deductible.
+                    Tell us the gift you have in mind — we'll reach out as soon
+                    as secure giving is live.
                   </p>
 
-                  {/* Recurring toggle */}
                   <div className="mt-7">
                     <div className="inline-flex rounded-full border border-navy/15 bg-sand p-1">
                       <button
@@ -155,7 +173,6 @@ function DonatePage() {
                     </div>
                   </div>
 
-                  {/* Preset amounts */}
                   <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
                     {presets.map((p) => (
                       <button
@@ -176,7 +193,6 @@ function DonatePage() {
                     ))}
                   </div>
 
-                  {/* Custom amount */}
                   <div className="mt-4">
                     <label
                       htmlFor="custom"
@@ -202,67 +218,45 @@ function DonatePage() {
                     </div>
                   </div>
 
-                  {/* Donor info */}
-                  <div className="mt-8 grid gap-4 sm:grid-cols-2">
-                    <div>
-                      <label
-                        htmlFor="name"
-                        className="text-sm font-medium text-foreground/80"
-                      >
-                        Name
-                      </label>
-                      <input
-                        id="name"
-                        type="text"
-                        required
-                        value={name}
-                        onChange={(e) => setName(e.target.value)}
-                        className="mt-2 w-full rounded-xl border border-navy/15 bg-background px-4 py-3 text-base text-navy focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30"
-                      />
-                    </div>
-                    <div>
-                      <label
-                        htmlFor="email"
-                        className="text-sm font-medium text-foreground/80"
-                      >
-                        Email
-                      </label>
-                      <input
-                        id="email"
-                        type="email"
-                        required
-                        value={email}
-                        onChange={(e) => setEmail(e.target.value)}
-                        className="mt-2 w-full rounded-xl border border-navy/15 bg-background px-4 py-3 text-base text-navy focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30"
-                      />
-                    </div>
+                  <div className="mt-8">
+                    <label
+                      htmlFor="email"
+                      className="text-sm font-medium text-foreground/80"
+                    >
+                      Email address
+                    </label>
+                    <input
+                      id="email"
+                      type="email"
+                      required
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      placeholder="you@example.com"
+                      className="mt-2 w-full rounded-xl border border-navy/15 bg-background px-4 py-3 text-base text-navy placeholder:text-foreground/40 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30"
+                    />
                   </div>
 
                   <button
                     type="submit"
-                    disabled={gift < 1}
+                    disabled={!email}
                     className="mt-8 inline-flex w-full items-center justify-center rounded-full bg-navy px-6 py-4 text-base font-semibold text-primary-foreground transition-all hover:bg-navy-deep hover:shadow-lg hover:shadow-navy/20 disabled:cursor-not-allowed disabled:opacity-50"
                   >
-                    {recurring ? "Give " : "Donate "}
-                    {gift >= 1 ? `$${gift.toLocaleString()}` : ""}
-                    {recurring ? " / month" : ""}
+                    Notify me when giving launches
                   </button>
                   <p className="mt-4 text-center text-xs leading-relaxed text-foreground/55">
-                    Recovery Reform is a registered non-profit. Contributions
-                    are tax-deductible to the extent allowed by law. You'll
-                    receive a receipt by email.
+                    No payment is collected now. We'll only email you about the
+                    launch of online giving.
                   </p>
                 </form>
               )}
             </div>
 
-            {/* Impact sidebar */}
             <aside className="lg:pt-2">
               <p className="text-sm font-semibold uppercase tracking-widest text-teal">
                 Your impact
               </p>
               <h2 className="mt-4 font-display text-3xl font-bold text-navy">
-                Where your gift goes
+                Where your gift will go
               </h2>
               <p className="mt-4 text-base leading-relaxed text-foreground/75">
                 As a non-profit, every dollar goes straight to the people and
@@ -293,10 +287,12 @@ function DonatePage() {
               </div>
 
               <div className="mt-8 rounded-2xl bg-teal-soft p-6">
-                <p className="text-sm leading-relaxed text-navy">
-                  Prefer to give another way? Mail a check or reach out to
-                  coordinate a matching gift, stock transfer, or in-kind
-                  donation.
+                <h3 className="font-display text-base font-bold text-navy">
+                  Want to give today?
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-navy">
+                  Mail a check, arrange a matching gift, or coordinate a stock
+                  transfer — reach out and we'll make it easy.
                 </p>
                 <a
                   href="mailto:hello@recoveryreform.org"
