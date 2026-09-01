@@ -28,13 +28,14 @@ export const founders: Founder[] = [
   {
     name: "McCauley Sexton",
     role: "Executive Director",
-    tags: ["Peer Support Specialist", "Coach", "Mentor", "Harm Reduction Expert"],
+    tags: ["Advocate", "Harm Reduction Outreach", "Content Creator", "Author & Educator"],
     initials: "MS",
     image: null,
     bio: [
-      "McCauley Sexton is a peer support specialist, coach, mentor, and harm reduction expert who founded Recovery Reform to build the kind of community he wished existed on his own path.",
-      "As Executive Director, McCauley leads with lived experience — the conviction that recovery is not one-size-fits-all and that people deserve support without judgement, without prerequisites, and without being told there is only one right way forward.",
-      "His approach centers harm reduction: meet people where they are, reduce the risks and harms they face today, and walk alongside them at whatever pace makes sense for their life. Mentorship and coaching are the connective tissue — practical, human, and steady.",
+      "McCauley Sexton is an advocate, harm reduction outreach worker, content creator, and author of manualized educational content committed to challenging the systemic harms of the 12-step movement, which he has come to understand as a dogmatic, covert religious institution that can cause significant harm to vulnerable people.",
+      "Although McCauley survived his own experience and was often considered a \u201Csuccess story,\u201D he came to recognize that he succeeded in spite of the system rather than because of it, while witnessing devastating consequences for many others. After beginning his content creation and advocacy work in 2020 and educating himself about harm reduction, modern addiction science, and alternatives to abstinence-only ideology, McCauley began receiving hundreds of messages from people describing experiences of abuse, coercion, grooming, sexual violence, misogyny, stigma, and other systemic harms within 12-step culture.",
+      "His work, including harm reduction outreach and the development of manualized educational resources, focuses on challenging outdated pseudoscience, the abstinence violation effect, authoritarianism, and the infantilization of people with substance use habits. Grounded in mutual respect, informed consent, anti-authoritarianism, and radical autonomy, McCauley rejects one-size-fits-all definitions of recovery or success and believes individuals have the right to define their own goals and relationship with substances.",
+      "He does not claim to have \u201Cthe way\u201D for anyone else, nor does he believe recovery is a universal goal. Instead, his work seeks to dismantle stigma and expand autonomy, evidence-based understanding, and self-defined pathways for people with substance use habits.",
     ],
   },
   {
