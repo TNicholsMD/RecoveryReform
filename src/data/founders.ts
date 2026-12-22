@@ -46,8 +46,8 @@ export const founders: Founder[] = [
     image: null,
     bio: [
       "Taylor Nichols, MD MS is a board certified addiction medicine physician and the Medical Director of Recovery Reform. He brings evidence-based medical care to a community too often shaped by stigma instead of science.",
-      "Dr. Nichols ensures that the support Recovery Reform offers rests on sound medicine — from medication-assisted treatment to the full spectrum of modern, compassionate addiction care — while honoring that clinical tools only work when paired with trust and human connection.",
-      "His role bridges the medical and the personal: helping peers understand their options, demystifying treatment, and advocating for care that treats the whole person, not just a diagnosis.",
+      "Dr. Nichols ensures that the support Recovery Reform offers rests on sound medicine across the full spectrum of modern, compassionate addiction care — honoring all pathways to recovery and creating positive connections.",
+      "His role bridges the medical and the personal: helping peers understand their options, demystifying treatment, and advocating for care that treats the whole person.",
     ],
   },
 ];
