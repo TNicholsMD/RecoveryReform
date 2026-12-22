@@ -87,7 +87,7 @@ function DonatePage() {
               Notify me when giving launches
             </a>
             <a
-              href="mailto:hello@recoveryreform.org"
+              href="mailto:recoveryreformpodcast@gmail.com"
               className="inline-flex items-center justify-center rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
             >
               Give another way
@@ -295,7 +295,7 @@ function DonatePage() {
                   transfer — reach out and we'll make it easy.
                 </p>
                 <a
-                  href="mailto:hello@recoveryreform.org"
+                  href="mailto:recoveryreformpodcast@gmail.com"
                   className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-navy transition-colors hover:text-teal"
                 >
                   Contact us

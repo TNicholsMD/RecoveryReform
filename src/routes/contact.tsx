@@ -273,10 +273,10 @@ function ContactPage() {
                     Write to us directly and we'll respond as soon as we can.
                   </p>
                   <a
-                    href="mailto:hello@recoveryreform.org"
+                    href="mailto:recoveryreformpodcast@gmail.com"
                     className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-navy transition-colors hover:text-teal"
                   >
-                    hello@recoveryreform.org
+                    recoveryreformpodcast@gmail.com
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M13 6l6 6-6 6" />
                     </svg>

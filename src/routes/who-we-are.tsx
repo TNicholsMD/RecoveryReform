@@ -146,7 +146,7 @@ function WhoWeArePage() {
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a
-              href="mailto:hello@recoveryreform.org"
+              href="mailto:recoveryreformpodcast@gmail.com"
               className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-navy transition-colors hover:bg-white/90"
             >
               Contact us

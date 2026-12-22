@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import logoAsset from "@/assets/recovery-reform-logo.png.asset.json";
+import logo from "@/assets/logo.png";
 
 export function Logo({
   className = "",
@@ -15,7 +15,7 @@ export function Logo({
       aria-label="Recovery Reform — home"
     >
       <img
-        src={logoAsset.url}
+        src={logo}
         alt="Recovery Reform"
         width={44}
         height={44}

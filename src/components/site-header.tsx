@@ -29,7 +29,7 @@ export function SiteHeader() {
             </Link>
           ))}
           <a
-            href="mailto:hello@recoveryreform.org"
+            href="mailto:recoveryreformpodcast@gmail.com"
             className="inline-flex items-center justify-center rounded-full border border-navy/20 px-5 py-2.5 text-sm font-semibold text-navy transition-all hover:bg-sand"
           >
             Get Support
@@ -86,7 +86,7 @@ export function SiteHeader() {
               </Link>
             ))}
             <a
-              href="mailto:hello@recoveryreform.org"
+              href="mailto:recoveryreformpodcast@gmail.com"
               className="inline-flex items-center justify-center rounded-full border border-navy/20 px-5 py-3 text-sm font-semibold text-navy"
               onClick={() => setOpen(false)}
             >

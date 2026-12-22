@@ -32,7 +32,7 @@ export const Route = createFileRoute("/api/public/contact")({
 
         const apiKey = process.env["RESEND_API_KEY"];
         const toInbox =
-          process.env["CONTACT_INBOX"] || "hello@recoveryreform.org";
+          process.env["CONTACT_INBOX"] || "recoveryreformpodcast@gmail.com";
         const fromAddress =
           process.env["RESEND_FROM"] || "Recovery Reform <onboarding@resend.dev>";
 
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/api/public/contact")({
           return Response.json(
             {
               error:
-                "Email delivery is not configured yet. Please email hello@recoveryreform.org directly while we finish setup.",
+                "Email delivery is not configured yet. Please email recoveryreformpodcast@gmail.com directly while we finish setup.",
             },
             { status: 503 }
           );

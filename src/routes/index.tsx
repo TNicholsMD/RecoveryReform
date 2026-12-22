@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Link } from "@tanstack/react-router";
-import heroAsset from "@/assets/hero-light.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -66,14 +65,6 @@ function Index() {
     <div>
       {/* Hero */}
       <section className="hero-gradient relative overflow-hidden text-white">
-        <img
-          src={heroAsset.url}
-          alt=""
-          aria-hidden="true"
-          width={1600}
-          height={1008}
-          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-25"
-        />
         <div className="absolute inset-0 bg-navy-deep/30" />
         <div className="relative mx-auto max-w-6xl px-5 py-24 sm:px-8 sm:py-32">
           <p className="inline-flex items-center rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-xs font-medium uppercase tracking-widest text-white/80">
@@ -95,7 +86,7 @@ function Index() {
               Who We Are
             </Link>
             <a
-              href="mailto:hello@recoveryreform.org"
+              href="mailto:recoveryreformpodcast@gmail.com"
               className="inline-flex items-center justify-center rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
             >
               Get Support
@@ -261,7 +252,7 @@ function Index() {
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a
-              href="mailto:hello@recoveryreform.org"
+              href="mailto:recoveryreformpodcast@gmail.com"
               className="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-navy transition-colors hover:bg-white/90"
             >
               Contact us
