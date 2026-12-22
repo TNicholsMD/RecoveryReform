@@ -52,10 +52,6 @@ const values = [
     body: "Whoever you are and wherever you are, you are welcome here — no prerequisites, no checklists.",
   },
   {
-    title: "Lived experience",
-    body: "The people supporting you have been there. That shared understanding changes everything.",
-  },
-  {
     title: "Many paths",
     body: "Recovery is not one-size-fits-all. We honor whatever honest path forward works for you.",
   },
@@ -177,7 +173,7 @@ function Index() {
               The principles we don't compromise on
             </h2>
           </div>
-          <div className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-navy/10 bg-navy/10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-navy/10 bg-navy/10 sm:grid-cols-3">
             {values.map((v) => (
               <div key={v.title} className="bg-card p-8">
                 <h3 className="font-display text-lg font-bold text-navy">
