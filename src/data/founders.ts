@@ -41,7 +41,7 @@ export const founders: Founder[] = [
   {
     name: "Taylor Nichols, MD MS",
     role: "Medical Director",
-    tags: ["Board Certified Addiction Medicine", "Physician", "Evidence-Based Care"],
+    tags: ["Board-certified Addiction Medicine Physician"],
     initials: "TN",
     image: null,
     bio: [
