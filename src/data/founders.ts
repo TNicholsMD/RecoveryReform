@@ -28,7 +28,7 @@ export const founders: Founder[] = [
   {
     name: "McCauley Sexton",
     role: "Executive Director",
-    tags: ["Advocate", "Harm Reduction Outreach", "Content Creator", "Author & Educator"],
+    tags: ["Author & Educator", "Harm Reduction Outreach", "Advocate"],
     initials: "MS",
     image: null,
     bio: [
