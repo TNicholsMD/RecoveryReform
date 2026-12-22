@@ -11,8 +11,8 @@ export function SiteFooter() {
               <Logo variant="light" />
             </div>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/70">
-              A non-profit peer support community built on lived experience,
-              harm reduction, and evidence-based care.
+              A peer support community built on harm reduction, lived experience,
+              and evidence-based care — meeting you exactly where you are.
             </p>
           </div>
 
